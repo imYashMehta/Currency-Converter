@@ -24,8 +24,6 @@ Built with **React hooks**, a custom **useCurrencyInfo** hook, and styled with *
 ---
 
 
----
-
 ## ⚙️ Installation & Setup
 
 1. **Clone the repository**
