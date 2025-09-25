@@ -1,16 +1,41 @@
-# React + Vite
+# 🌍 Currency Converter
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **React-based currency converter** app that allows you to convert between different currencies in real-time.  
+Built with **React hooks**, a custom **useCurrencyInfo** hook, and styled with **TailwindCSS**.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔄 Convert between multiple currencies instantly.  
+- 📊 Fetches live exchange rates using a custom `useCurrencyInfo` hook.  
+- ⬆️⬇️ Swap functionality to switch between currencies.  
+- 🎨 Clean and modern UI with TailwindCSS.  
+- 📱 Fully responsive design.
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🚀 Tech Stack
+
+- **React (Vite)** – Frontend framework  
+- **TailwindCSS** – Styling  
+- **JavaScript (ES6+)**  
+- **Custom Hooks** – For fetching and managing exchange rate data  
+
+---
+
+
+---
+
+## ⚙️ Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/currency-converter.git
+   cd currency-converter
+
+2. **Install dependencies**
+    ```
+    npm install
+3. **Run the project**
+    ```
+    npm run dev
